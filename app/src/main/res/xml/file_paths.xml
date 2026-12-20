@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- filesDir/meeting_photos/ : fotos tomadas con la cámara para las reuniones -->
+    <files-path name="meeting_photos" path="meeting_photos/" />
+    <!-- filesDir/chat_videos/ : videos grabados con la cámara para el chat (se borran tras subirlos) -->
+    <files-path name="chat_videos" path="chat_videos/" />
+</paths>

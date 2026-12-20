@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calendario con tres personas (reunión). El grupo se reduce al 83 % para quedar dentro
+     de la zona segura (66 dp) de los íconos adaptativos. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.83"
+        android:scaleY="0.83">
+        <!-- Tarjeta del calendario -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M35,32H73a7,7 0 0 1 7,7V77a7,7 0 0 1 -7,7H35a7,7 0 0 1 -7,-7V39a7,7 0 0 1 7,-7z" />
+        <!-- Cabecera naranja -->
+        <path
+            android:fillColor="#FFFF795E"
+            android:pathData="M28,46L28,39a7,7 0 0 1 7,-7L73,32a7,7 0 0 1 7,7L80,46z" />
+        <!-- Anillas -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M38,28.5a2.5,2.5 0 0 1 5,0V35.5a2.5,2.5 0 0 1 -5,0z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M65,28.5a2.5,2.5 0 0 1 5,0V35.5a2.5,2.5 0 0 1 -5,0z" />
+        <!-- Personas laterales -->
+        <path
+            android:fillColor="#FF9CC2FF"
+            android:pathData="M37.5,63a4,4 0 1 0 8,0a4,4 0 1 0 -8,0z" />
+        <path
+            android:fillColor="#FF9CC2FF"
+            android:pathData="M62.5,63a4,4 0 1 0 8,0a4,4 0 1 0 -8,0z" />
+        <path
+            android:fillColor="#FF9CC2FF"
+            android:pathData="M34,78a7.5,7.5 0 0 1 15,0z" />
+        <path
+            android:fillColor="#FF9CC2FF"
+            android:pathData="M59,78a7.5,7.5 0 0 1 15,0z" />
+        <!-- Persona central -->
+        <path
+            android:fillColor="#FF2C6BD6"
+            android:pathData="M48.5,60a5.5,5.5 0 1 0 11,0a5.5,5.5 0 1 0 -11,0z" />
+        <path
+            android:fillColor="#FF2C6BD6"
+            android:pathData="M44,78a10,10 0 0 1 20,0z" />
+    </group>
+</vector>

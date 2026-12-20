@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Versión de un solo color para los íconos temáticos de Android 13+ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.83"
+        android:scaleY="0.83">
+        <!-- Contorno del calendario -->
+        <path
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3"
+            android:pathData="M35,32H73a7,7 0 0 1 7,7V77a7,7 0 0 1 -7,7H35a7,7 0 0 1 -7,-7V39a7,7 0 0 1 7,-7z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M28,46L28,39a7,7 0 0 1 7,-7L73,32a7,7 0 0 1 7,7L80,46z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M38,28.5a2.5,2.5 0 0 1 5,0V35.5a2.5,2.5 0 0 1 -5,0z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M65,28.5a2.5,2.5 0 0 1 5,0V35.5a2.5,2.5 0 0 1 -5,0z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M37.5,63a4,4 0 1 0 8,0a4,4 0 1 0 -8,0zM62.5,63a4,4 0 1 0 8,0a4,4 0 1 0 -8,0zM34,78a7.5,7.5 0 0 1 15,0zM59,78a7.5,7.5 0 0 1 15,0z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M48.5,60a5.5,5.5 0 1 0 11,0a5.5,5.5 0 1 0 -11,0zM44,78a10,10 0 0 1 20,0z" />
+    </group>
+</vector>
