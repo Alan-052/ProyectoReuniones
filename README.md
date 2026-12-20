@@ -44,4 +44,4 @@ Aplicación móvil nativa para **Android** orientada a la organización centrali
 
 - Amairani García González
 - Alan Salinas Pascual (@Alan-052)
-- Héctor Rubén Martínez Reyes (@Hector-Ruben) — rol por confirmar
+- Héctor Rubén Martínez Reyes (@Hector-Ruben)
